@@ -6,7 +6,7 @@ import os
 
 # --- Configuration ---
 # Use your provided key
-GEMINI_API_KEY = "AIzaSyAjnuASU52oVXipt1nGaEn-DTQgHqNgtfg" 
+GEMINI_API_KEY = "GEMINI_API_KEY" 
 
 model = None
 
